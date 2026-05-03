@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Auto Model Selector</title>
+    <style>
+        body { width: 300px; padding: 10px; font-family: sans-serif; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+        select { width: 100%; padding: 8px; box-sizing: border-box; border-radius: 4px; border: 1px solid #ccc; font-size: 14px; }
+        button { padding: 8px 15px; background: #007bff; color: white; border: none; cursor: pointer; border-radius: 4px; width: 100%; font-size: 14px; margin-top: 10px; }
+        button:hover { background: #0056b3; }
+        .status { margin-top: 10px; color: green; font-size: 0.9em; text-align: center; }
+    </style>
+</head>
+<body>
+    <h3>Default Models</h3>
+    <div class="form-group">
+        <label for="chatgpt">ChatGPT</label>
+        <select id="chatgpt">
+            <option value="None">None</option>
+            <option value="Instant">Instant</option>
+            <option value="Thinking">Thinking</option>
+            <option value="Pro">Pro</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="claude">Claude</label>
+        <select id="claude">
+            <option value="None">None</option>
+            <option value="Opus 3">Opus 3</option>
+            <option value="Haiku 4.5">Haiku 4.5</option>
+            <option value="Sonnet 4.5">Sonnet 4.5</option>
+            <option value="Sonnet 4.6">Sonnet 4.6</option>
+            <option value="Opus 4.6">Opus 4.6</option>
+            <option value="Opus 4.7">Opus 4.7</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="gemini">Gemini</label>
+        <select id="gemini">
+            <option value="None">None</option>
+            <option value="Fast">Fast</option>
+            <option value="Thinking">Thinking</option>
+            <option value="Pro">Pro</option>
+        </select>
+    </div>
+    <button id="saveBtn">Save Settings</button>
+    <div id="status" class="status"></div>
+    <script src="storage.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
